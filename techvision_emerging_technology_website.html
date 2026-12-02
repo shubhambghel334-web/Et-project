@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechVision | Emerging Technologies</title>
+<style>
+:root{--bg:#08111f;--panel:#101e32;--text:#eef5ff;--muted:#a8b7cc;--accent:#53d6c7;--accent2:#8b7cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{position:sticky;top:0;z-index:10;background:#08111feF;border-bottom:1px solid #ffffff18;backdrop-filter:blur(12px)}
+.nav{max-width:1120px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:.4px}.logo span{color:var(--accent)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:.94rem}nav a:hover{color:var(--accent)}
+.hero{max-width:1120px;margin:auto;padding:86px 22px 74px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;margin:14px 0 20px;letter-spacing:-2px}
+h1 span{background:linear-gradient(90deg,var(--accent),#9b8cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:620px}
+.btn{display:inline-block;margin-top:18px;padding:12px 20px;border-radius:9px;background:var(--accent);color:#06131b;text-decoration:none;font-weight:800}
+.orbit{min-height:310px;border-radius:28px;background:radial-gradient(circle at 50% 48%,#294d70 0,#152b48 34%,#101b31 68%);display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid #ffffff20}
+.orbit:before,.orbit:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #70e6dc70;border-radius:50%;transform:rotateX(65deg)}
+.orbit:after{width:290px;height:290px;transform:rotateX(65deg) rotateZ(55deg)}
+.core{font-size:5rem;filter:drop-shadow(0 0 25px #53d6c7);z-index:1}
+.float{position:absolute;font-size:1.8rem}.f1{top:22%;left:20%}.f2{top:25%;right:18%}.f3{bottom:20%;left:22%}.f4{bottom:18%;right:20%}
+section{max-width:1120px;margin:auto;padding:58px 22px}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:2rem;margin:5px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid #ffffff14;border-radius:16px;padding:23px;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:#53d6c788}
+.icon{font-size:2rem}.card h3{margin:12px 0 7px}.card p{color:var(--muted);margin:0 0 12px}.tag{display:inline-block;color:var(--accent);font-size:.78rem;font-weight:700;background:#53d6c718;padding:4px 9px;border-radius:30px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.panel{background:linear-gradient(145deg,#142741,#101a2d);border:1px solid #ffffff15;border-radius:18px;padding:26px}
+.panel h3{margin-top:0}.panel p,.panel li{color:var(--muted)}
+ul{padding-left:20px}.quiz{text-align:center}.quiz button{border:1px solid #ffffff25;background:#1b2e49;color:var(--text);padding:10px 14px;border-radius:8px;margin:6px;cursor:pointer}.quiz button:hover{border-color:var(--accent)}
+#answer{min-height:28px;color:var(--accent);font-weight:700;margin-top:12px}
+footer{text-align:center;padding:28px 18px;border-top:1px solid #ffffff18;color:var(--muted);font-size:.9rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:55px}.orbit{min-height:240px}.cards{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}nav{gap:11px}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">Tech<span>Vision</span></div><nav><a href="#home">Home</a><a href="#technologies">Technologies</a><a href="#impact">Impact</a><a href="#quiz">Quiz</a></nav></div></header>
+<main>
+<div class="hero" id="home">
+  <div><div class="eyebrow">Explore tomorrow, today</div><h1>The Future Is <span>Emerging.</span></h1>
+  <p>Discover the technologies transforming the way we live, learn, work and connect. From artificial intelligence to smart connected devices, innovation is shaping our future.</p>
+  <a class="btn" href="#technologies">Explore Technologies ↓</a></div>
+  <div class="orbit" aria-label="Illustration representing connected technology"><div class="core">✦</div><span class="float f1">🤖</span><span class="float f2">🧠</span><span class="float f3">🌐</span><span class="float f4">🚀</span></div>
+</div>
+<section id="technologies"><div class="section-head"><div class="eyebrow">What's changing the world?</div><h2>Emerging Technologies</h2><p>Some important technologies to know about</p></div>
+<div class="cards">
+ <article class="card"><div class="icon">🧠</div><span class="tag">01 · Intelligence</span><h3>Artificial Intelligence</h3><p>AI enables computers to perform tasks that usually require human intelligence, such as learning, understanding language and recognizing images.</p></article>
+ <article class="card"><div class="icon">🏠</div><span class="tag">02 · Connectivity</span><h3>Internet of Things</h3><p>IoT connects everyday objects to the internet so they can collect and exchange data, such as smart watches and home devices.</p></article>
+ <article class="card"><div class="icon">🦾</div><span class="tag">03 · Automation</span><h3>Robotics</h3><p>Robots can help people complete precise, repetitive or risky tasks in factories, hospitals, agriculture and space exploration.</p></article>
+ <article class="card"><div class="icon">🥽</div><span class="tag">04 · Experiences</span><h3>AR &amp; VR</h3><p>Augmented reality adds digital elements to the real world, while virtual reality creates an immersive computer-generated environment.</p></article>
+ <article class="card"><div class="icon">🔗</div><span class="tag">05 · Digital trust</span><h3>Blockchain</h3><p>Blockchain is a shared digital record system designed to make information difficult to alter. It can support tracking and secure transactions.</p></article>
+ <article class="card"><div class="icon">🌱</div><span class="tag">06 · Sustainability</span><h3>Green Technology</h3><p>Green technology helps reduce environmental impact through renewable energy, efficient transport and smarter use of resources.</p></article>
+</div></section>
+<section id="impact"><div class="section-head"><div class="eyebrow">Technology with purpose</div><h2>How can it help society?</h2><p>Innovation brings opportunities as well as responsibilities.</p></div>
+<div class="split"><div class="panel"><h3>✨ Positive impact</h3><ul><li>Improves healthcare and medical research</li><li>Makes learning more accessible</li><li>Helps businesses work efficiently</li><li>Supports safer transport and cleaner energy</li></ul></div>
+<div class="panel"><h3>⚖️ Challenges to consider</h3><ul><li>Protecting personal data and privacy</li><li>Cybersecurity and online safety</li><li>Job changes and the need for new skills</li><li>Fair access and responsible use of technology</li></ul></div></div></section>
+<section id="quiz"><div class="panel quiz"><div class="eyebrow">Test your knowledge</div><h2>Quick Technology Quiz</h2><p>Which technology connects everyday devices to the internet?</p><button onclick="check('AI')">Artificial Intelligence</button><button onclick="check('IoT')">Internet of Things</button><button onclick="check('VR')">Virtual Reality</button><div id="answer" aria-live="polite"></div></div></section>
+</main>
+<footer>TechVision · Emerging Technology Assignment<br>Created for educational purposes</footer>
+<script>
+function check(choice){const el=document.getElementById('answer');el.textContent=choice==='IoT'?'Correct! IoT connects physical devices to the internet.':'Not quite. Try again! Hint: it stands for Internet of Things.';}
+</script>
+</body></html>
